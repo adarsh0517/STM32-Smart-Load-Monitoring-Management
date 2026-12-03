@@ -1,5 +1,3 @@
-# STM32-Smart-Load-Monitoring-Management
-
 # STM32 Smart Load Monitoring and Management System
 
 ## Project Overview
